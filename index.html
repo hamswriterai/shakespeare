@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Shakespeare Shelf — Six Plays, Played in 2D</title>
+<meta name="description" content="Six interactive reading editions of Shakespeare: Othello, Richard II, Hamlet, King Lear, Macbeth, and The Tempest. Original text with modern paraphrase, act by act.">
+<style>
+  :root{
+    --ink:#f3ead8; --muted:#b8a888; --gold:#c9a45c; --bg:#14100c; --card:#1e1812; --line:#3a2f22;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1100px 520px at 50% -120px,#2b2116 0%,var(--bg) 62%);color:var(--ink);
+       font-family:Georgia,'Iowan Old Style','Times New Roman',serif;line-height:1.55}
+  main{max-width:1020px;margin:0 auto;padding:64px 22px 72px}
+  .kicker{text-align:center;letter-spacing:.34em;text-transform:uppercase;font-size:12px;color:var(--gold)}
+  h1{text-align:center;font-size:clamp(38px,6vw,62px);line-height:1.08;margin:14px 0 10px;font-weight:500}
+  .sub{text-align:center;color:var(--muted);max-width:620px;margin:0 auto 14px;font-size:17px}
+  .rule{width:120px;height:1px;background:var(--gold);margin:26px auto 40px;opacity:.75}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+  a.play{display:block;text-decoration:none;color:inherit;background:linear-gradient(180deg,#241c13,var(--card));
+         border:1px solid var(--line);border-radius:14px;padding:26px 24px 22px;transition:transform .18s ease,border-color .18s ease}
+  a.play:hover{transform:translateY(-3px);border-color:var(--gold)}
+  .genre{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+  h2{margin:8px 0 4px;font-size:30px;font-weight:500}
+  .full{color:var(--muted);font-style:italic;font-size:15px;margin:0 0 14px}
+  blockquote{margin:0 0 16px;padding-left:14px;border-left:2px solid var(--gold);color:#e6d9bd;font-style:italic}
+  .go{font-size:14px;letter-spacing:.06em;color:var(--gold)}
+  footer{text-align:center;color:var(--muted);font-size:14px;margin-top:48px}
+  footer .note{max-width:560px;margin:0 auto}
+</style>
+</head>
+<body>
+<main>
+  <p class="kicker">Interactive Reading Editions</p>
+  <h1>The Shakespeare Shelf</h1>
+  <p class="sub">Six plays, played out in 2D — the original text with a modern paraphrase beside it, act by act.</p>
+  <div class="rule"></div>
+
+  <section class="grid">
+    <a class="play" href="https://hamswriterai.github.io/othello/">
+      <span class="genre">Tragedy · c. 1603</span>
+      <h2>Othello</h2>
+      <p class="full">The Tragedy of Othello, the Moor of Venice</p>
+      <blockquote>“Put out the light, and then put out the light.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+
+    <a class="play" href="https://hamswriterai.github.io/richard-ii/">
+      <span class="genre">History · c. 1595</span>
+      <h2>Richard II</h2>
+      <p class="full">The Tragedy of King Richard the Second</p>
+      <blockquote>“For God’s sake, let us sit upon the ground / And tell sad stories of the death of kings.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+
+    <a class="play" href="https://hamswriterai.github.io/hamlet/">
+      <span class="genre">Tragedy · c. 1600</span>
+      <h2>Hamlet</h2>
+      <p class="full">The Tragedy of Hamlet, Prince of Denmark</p>
+      <blockquote>“To be, or not to be, that is the question.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+
+    <a class="play" href="https://hamswriterai.github.io/king-lear/">
+      <span class="genre">Tragedy · c. 1605</span>
+      <h2>King Lear</h2>
+      <p class="full">The Tragedy of King Lear</p>
+      <blockquote>“Nothing will come of nothing.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+
+    <a class="play" href="https://hamswriterai.github.io/macbeth/">
+      <span class="genre">Tragedy · c. 1606</span>
+      <h2>Macbeth</h2>
+      <p class="full">The Tragedy of Macbeth</p>
+      <blockquote>“Tomorrow, and tomorrow, and tomorrow.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+
+    <a class="play" href="https://hamswriterai.github.io/the-tempest/">
+      <span class="genre">Romance · c. 1611</span>
+      <h2>The Tempest</h2>
+      <p class="full">The Tempest</p>
+      <blockquote>“We are such stuff / As dreams are made on.”</blockquote>
+      <span class="go">Begin at Act I →</span>
+    </a>
+  </section>
+
+  <footer>
+    <p class="note">Each edition keeps Shakespeare’s words on one side and a plain-English paraphrase on the other, so the play can be followed speech by speech.</p>
+  </footer>
+</main>
+</body>
+</html>
